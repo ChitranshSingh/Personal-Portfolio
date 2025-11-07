@@ -203,4 +203,65 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     `;
     document.head.appendChild(addStyle);
+
+    const sections = document.querySelectorAll('section');
+    const navLinksList = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            if (window.pageYOffset >= sectionTop - 100) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navLinksList.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href').slice(1) === current) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    const counters = document.querySelectorAll('.skill-percentage');
+    let counted = false;
+
+    window.addEventListener('scroll', () => {
+        if (!counted) {
+            const skillsSection = document.getElementById('skills');
+            const skillsPosition = skillsSection.getBoundingClientRect().top;
+            const screenPosition = window.innerHeight;
+
+            if (skillsPosition < screenPosition) {
+                counters.forEach(counter => {
+                    const target = parseInt(counter.textContent);
+                    let count = 0;
+                    const increment = target / 50;
+
+                    const updateCounter = () => {
+                        if (count < target) {
+                            count += increment;
+                            counter.textContent = Math.ceil(count) + '%';
+                            setTimeout(updateCounter, 30);
+                        } else {
+                            counter.textContent = target + '%';
+                        }
+                    };
+
+                    updateCounter();
+                });
+                counted = true;
+            }
+        }
+    });
+
+    const projectTags = document.querySelectorAll('.project-tags span');
+    projectTags.forEach(tag => {
+        tag.addEventListener('click', function() {
+            const tagName = this.textContent;
+            console.log('Filtering by:', tagName);
+        });
+    });
 });
