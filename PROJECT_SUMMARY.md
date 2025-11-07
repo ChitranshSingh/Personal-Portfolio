@@ -174,16 +174,16 @@ ce61464 Initial commit: Add basic portfolio structure with HTML, CSS, and JavaSc
 5. Deploy to hosting service (GitHub Pages, Netlify, Vercel, etc.)
 
 ### Quick Customization Checklist
-- [ ] Update name in hero section
+- [x] Update name in hero section (Chitransh Singh)
 - [ ] Change job title/subtitle
-- [ ] Add your profile photo
+- [x] Add your profile photo (Generated placeholder)
 - [ ] Update about me text
 - [ ] Modify skills and percentages
-- [ ] Add your actual projects
-- [ ] Update contact information
+- [x] Add your actual projects (Generated placeholders with colored backgrounds)
+- [x] Update contact information (chitransh.singh@example.com, +91 98765 43210)
 - [ ] Change social media links
-- [ ] Replace email address
-- [ ] Update footer copyright
+- [x] Replace email address
+- [x] Update footer copyright (Chitransh Singh)
 
 ---
 

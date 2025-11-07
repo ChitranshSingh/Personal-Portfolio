@@ -249,11 +249,11 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-**Your Name**
-- Website: [your-website.com]
-- GitHub: [@yourusername]
-- LinkedIn: [Your LinkedIn]
-- Email: your.email@example.com
+**Chitransh Singh**
+- GitHub: [@chitranshsingh]
+- LinkedIn: [Chitransh Singh]
+- Email: chitransh.singh@example.com
+- Phone: +91 98765 43210
 
 ## 🙏 Acknowledgments
 
@@ -264,7 +264,7 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ## 📞 Support
 
-For support, email your.email@example.com or open an issue in the repository.
+For support, email chitransh.singh@example.com or open an issue in the repository.
 
 ## 🔄 Version History
 
